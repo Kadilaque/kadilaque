@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://kadilaque.github.io">
-    <img src="assets/banner.png" alt="márcio. Programando entre um despacho e outro." width="100%">
+    <img src="assets/banner.png" alt="márcio." width="100%">
   </a>
 </p>
 
